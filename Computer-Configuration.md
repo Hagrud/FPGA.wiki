@@ -11,3 +11,5 @@ Intel one can be found here: [Intel OpenCl](https://software.intel.com/en-us/art
 AMD one can be found here: [AMD OpenCl](http://developer.amd.com/amd-accelerated-parallel-processing-app-sdk/), make sure your AMD drivers are up-to-date.
 
 > Note : installing AMD drivers broke my CentOS graphical desktop.
+
+> Note : AMD drivers may allow OpenCl to detect both AMD GPU and Intel CPU.
