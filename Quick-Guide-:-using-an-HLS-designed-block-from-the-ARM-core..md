@@ -11,6 +11,12 @@ This part give a rapid view of the work presented in this [paper](http://www.cse
 
 > You will need to select the device you want to program.
 
+* Create the function you want to implement.
+
+* Run C synthesis.
+
+* Export RTL with format IP Catalog.
+
 ## Integrate the new IP.
 
 ## Run code on the ARM core.
