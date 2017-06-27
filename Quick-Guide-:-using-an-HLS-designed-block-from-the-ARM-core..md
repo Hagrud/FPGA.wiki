@@ -6,7 +6,7 @@ This part give a rapid view of the work presented in this [paper](http://www.cse
 ## Design a new IP with HLS.
 ***
 
-This part need to use Vivado HLS, I use version (2015.4)
+This part need to use Vivado HLS.
 
 ***
 
