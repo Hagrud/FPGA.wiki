@@ -4,7 +4,7 @@
 
 * Create a new project.
 
-> you will need to select the device you want to program.
+> You will need to select the device you want to program.
 
 ## Integrate the new IP.
 
