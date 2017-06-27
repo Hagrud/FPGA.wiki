@@ -12,4 +12,4 @@ AMD one can be found here: [AMD OpenCl](http://developer.amd.com/amd-accelerated
 
 > Note : installing AMD drivers broke my CentOS graphical desktop.
 
-> Note : AMD drivers may allow OpenCl to detect both AMD GPU and Intel CPU.
+> Note : AMD drivers may allow OpenCl to detect and use both AMD GPU and Intel CPU.
