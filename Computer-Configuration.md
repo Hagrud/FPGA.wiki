@@ -7,3 +7,7 @@ Intel one can be found here: [Intel OpenCl](https://software.intel.com/en-us/art
 > Note : Intel driver for GPU does not detect AMD cards.
 
 > Note : If you run with a Xeon Phi as main processor (not as a coprocessor) you may not be able to use OpenCl with thit device.
+
+AMD one can be found here: [AMD OpenCl](http://developer.amd.com/amd-accelerated-parallel-processing-app-sdk/), make sure your AMD drivers are up-to-date.
+
+> Note : installing AMD drivers broke my CentOS graphical desktop.
