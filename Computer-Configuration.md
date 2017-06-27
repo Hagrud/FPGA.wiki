@@ -16,3 +16,14 @@ AMD one can be found here: [AMD OpenCl](http://developer.amd.com/amd-accelerated
 > Note : installing AMD drivers broke my CentOS graphical desktop.
 
 > Note : AMD drivers may allow OpenCl to detect and use both AMD GPU and Intel CPU.
+
+### Install pyOpenCl
+Before : Make sure you have:
+* An OpenCl SDK adapted to your devices.
+* gcc/g++ installed.
+* python
+Check this [place](https://pypi.python.org/pypi/pyopencl) if you wan't more information on pyOpenCl installation
+
+***
+I recommend to use pip to install pyOpenCl
+`pip install pyopencl`
