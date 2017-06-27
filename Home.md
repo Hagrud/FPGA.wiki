@@ -8,4 +8,4 @@ Here are some information related to this git.
 
 Devices:
 - Computer 1 : Intel Xeon Phi 7250, CentOs
-- Computer 2 : Intel Core I7-3770 CPU, AMD Radeon HD 7570
+- Computer 2 : Intel Core I7-3770 CPU, AMD Radeon HD 7570, CentOS
