@@ -7,7 +7,8 @@ In order to use pyOpenCl we need to install an OpenCl SDK.
 Intel one can be found here: [Intel OpenCl](https://software.intel.com/en-us/articles/opencl-drivers), you should download and install : 
 * The SDK for your OS. 
 * The drivers for your devices.
-Intel SDK may dependencies as [mono](http://www.mono-project.com/download/#download-lin), It will prevent you during the installation process.
+
+Intel SDK may dependencies such as [mono](http://www.mono-project.com/download/#download-lin), It will prevent you during the installation process.
 
 > Note : Intel driver for GPU does not detect AMD cards.
 
