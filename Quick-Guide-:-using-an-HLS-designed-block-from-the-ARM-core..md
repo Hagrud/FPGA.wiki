@@ -17,6 +17,8 @@ This part give a rapid view of the work presented in this [paper](http://www.cse
 
 * Export RTL with format IP Catalog.
 
+> It should create a new folder called _impl_.
+
 ## Integrate the new IP.
 
 ## Run code on the ARM core.
