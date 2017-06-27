@@ -25,5 +25,5 @@ Before : Make sure you have:
 Check this [place](https://pypi.python.org/pypi/pyopencl) if you wan't more information on pyOpenCl installation
 
 ***
-I recommend to use pip to install pyOpenCl
+I recommend to use pip to install pyOpenCl :
 `pip install pyopencl`
