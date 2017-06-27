@@ -33,9 +33,9 @@ This part need Vivado.
 
 * Go to **IP Catalog** and then to **IP Settings**, in the **Repository Manager** add the folder _impl_ previously created.
 
-* Create a block design.
+* Create a block design :
 
-* Add an IP Zynq processing system and configure it.
+* * Add an IP Zynq processing system and configure it.
 
 > You will need to "Enable general purpose AXI master interface 0" on 32 GP AXI Master/Slave ports
 
