@@ -29,6 +29,10 @@ This part need Vivado.
 
 ***
 
+* Create new project.
+
+* Go to **IP Catalog** and then to **IP Settings**, in the **Repository Manager** add the folder _impl_ previously created.
+
 ## Run code on the ARM core.
 ***
 
