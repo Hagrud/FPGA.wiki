@@ -10,4 +10,4 @@ Devices:
 - Computer 1 : Intel Xeon Phi 7250, CentOs
 - Computer 2 : Intel Core I7-3770 CPU, AMD Radeon HD 7570, CentOS
 
-* Computer configuration
+* [Computer configuration](https://github.com/Hagrud/FPGA/wiki/Computer-Configuration)
