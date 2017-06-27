@@ -1,0 +1,5 @@
+This folder contain all python code used for this project.
+
+***
+Note about python version: using intel python distribution can highly improve performances.
+***
