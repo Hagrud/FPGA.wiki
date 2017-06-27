@@ -1,11 +1,14 @@
 
 ***
-This part give a rapid view of the work presented in this [paper](http://www.cse.chalmers.se/~joels/writing/ZynqOpenCL.pdf) if you block on one step please read it.
+This part give a rapid view of the work presented in this [paper](http://www.cse.chalmers.se/~joels/writing/ZynqOpenCL.pdf) if you want more details on one step please read it.
 ***
 
 ## Design a new IP with HLS.
+***
 
-> This part need to use Vivado HLS, I use version (2015.4)
+This part need to use Vivado HLS, I use version (2015.4)
+
+***
 
 * Create a new project.
 
@@ -20,5 +23,15 @@ This part give a rapid view of the work presented in this [paper](http://www.cse
 > It should create a new folder called _impl_.
 
 ## Integrate the new IP.
+***
+
+This part need Vivado.
+
+***
 
 ## Run code on the ARM core.
+***
+
+This part need Vivado SDK.
+
+***
