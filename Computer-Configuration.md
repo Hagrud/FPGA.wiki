@@ -1,4 +1,4 @@
-#Installation
+# Installation
 ## OpenCl
 
 Intel one can be found here: [Intel OpenCl](https://software.intel.com/en-us/articles/opencl-drivers), you should download and install : 
