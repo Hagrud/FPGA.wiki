@@ -5,4 +5,4 @@ Intel one can be found here: [Intel OpenCl](https://software.intel.com/en-us/art
 * The SDK for your OS. 
 * The drivers for your devices.
 > Note : Intel driver for GPU does not detect AMD cards.
->        If you run with a Xeon Phi as main processor (not as a coprocessor) you may not be able to use OpenCl with thit device.
+> If you run with a Xeon Phi as main processor (not as a coprocessor) you may not be able to use OpenCl with thit device.
