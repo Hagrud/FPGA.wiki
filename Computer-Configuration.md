@@ -1,8 +1,5 @@
-##  Install PyOpenCl
-
-In order to use pyOpenCl we need to install an OpenCl SDK.
-
-### Install OpenCl
+#Installation
+## OpenCl
 
 Intel one can be found here: [Intel OpenCl](https://software.intel.com/en-us/articles/opencl-drivers), you should download and install : 
 * The SDK for your OS. 
@@ -20,7 +17,8 @@ AMD one can be found here: [AMD OpenCl](http://developer.amd.com/amd-accelerated
 
 > Note : AMD drivers may allow OpenCl to detect and use both AMD GPU and Intel CPU.
 
-### Install pyOpenCl
+## Python stuff
+###  pyOpenCl
 Before : Make sure you have:
 * An OpenCl SDK adapted to your devices.
 * gcc/g++ installed.
