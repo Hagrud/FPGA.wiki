@@ -61,3 +61,11 @@ This part need Vivado.
 This part need Vivado SDK.
 
 ***
+
+* Create a new application project.
+
+> In this case I use a standalone project.
+
+> You can use the template Hello World.
+
+*
