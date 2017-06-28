@@ -49,6 +49,10 @@ This part need Vivado.
 
 * Generate Bitstream.
 
+* Export hardware.
+
+> You will need to include Bitstream.
+
 ## Run code on the ARM core.
 ***
 
