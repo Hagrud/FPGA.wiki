@@ -53,6 +53,8 @@ This part need Vivado.
 
 > You will need to include Bitstream.
 
+> You can launch the SDK from vivado.
+
 ## Run code on the ARM core.
 ***
 
