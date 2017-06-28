@@ -68,4 +68,7 @@ This part need Vivado SDK.
 
 > You can use the template Hello World.
 
-*
+* Write your code and try it.
+
+> Change the Heap Size in the lscript.ld file if you need to use a lot of memory.
+> Check yours malloc.
