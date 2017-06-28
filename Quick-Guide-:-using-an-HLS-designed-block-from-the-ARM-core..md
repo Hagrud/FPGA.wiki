@@ -71,3 +71,9 @@ This part need Vivado SDK.
 * Write your code and try it.
 
 > Change the Heap Size in the lscript.ld file if you need to use a lot of memory.
+
+***
+
+Writing the code.
+
+***
