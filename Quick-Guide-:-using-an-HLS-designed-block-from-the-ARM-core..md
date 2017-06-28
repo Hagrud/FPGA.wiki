@@ -75,3 +75,4 @@ This part need Vivado SDK.
 
 ## Writing the code.
 
+### Access the IP block.
