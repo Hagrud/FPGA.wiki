@@ -18,5 +18,6 @@ Example in c :
 
 `
 xillybus_in = fopen("/dev/xillybus_write_32");
+
 xillybus_out = fopen(""/dev/xillybus_read_32");
 `
