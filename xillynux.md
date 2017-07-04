@@ -15,4 +15,8 @@ Xillybus is 2(4) fifo devices(in and out), 4 files are provided to access them:
 Thoses files represent the fifo devices you just have to read/write in them to access/send data through xillybus.
 
 Example in c : 
-`xillybus_in = fopen("/dev/xillybus_write_32")`
+
+`
+xillybus_in = fopen("/dev/xillybus_write_32");
+xillybus_out = fopen(""/dev/xillybus_read_32");
+`
