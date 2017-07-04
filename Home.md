@@ -2,7 +2,7 @@ Here are some information related to this git.
 
 * [Python](https://github.com/Hagrud/FPGA/wiki/python)
 * [Vivado](https://github.com/Hagrud/FPGA/wiki/vivado)
-
+* [Xillynux](https://github.com/Hagrud/FPGA/wiki/xillynux)
 
 ***
 
