@@ -16,5 +16,7 @@ Thoses files represent the fifo devices you just have to read/write in them to a
 
 Example in c : 
 
-    code
+    int xillybus_in = fopen("/dev/xillybus_read_32");
+    int xillybus_out = fopen("/dev/xillybus_write_32");
+    
 
