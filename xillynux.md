@@ -18,5 +18,9 @@ Example in c :
 
     int xillybus_in = fopen("/dev/xillybus_read_32");
     int xillybus_out = fopen("/dev/xillybus_write_32");
-    
+    int out = ...;
+    int in = ...;
+
+    fwrite(xillybus_out, &out, sizeof(int));
+    fread(xillybus_in, &in, sizeof(int));
 
