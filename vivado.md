@@ -10,4 +10,4 @@ Here is a quick view of the vivado tools we use.
 
 ***
 
-[Here](https://github.com/Hagrud/FPGA/wiki/Quick-Guide-:-using-an-HLS-designed-block-from-the-ARM-core.) is a quick view of how to program the zedboard with thoses tools
+[Here](https://bitbucket.org/Vebert/fpga/wiki/Quick%20guide%20:%20using%20an%20HLS%20design%20block%20from%20the%20arm%20core) is a quick view of how to program the zedboard with thoses tools
